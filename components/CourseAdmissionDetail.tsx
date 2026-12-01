@@ -43,8 +43,15 @@ export default function CourseAdmissionDetail({ course, formUp = false }: Props)
           <p className={`text-lg sm:text-xl text-white/90 max-w-2xl mx-auto mb-2${formUp ? " lg:mx-0" : ""}`}>
             {course.full}
           </p>
-          <p className={`text-base sm:text-lg text-white/80 max-w-2xl mx-auto mb-8${formUp ? " lg:mx-0" : ""}`}>
+          <p className={`text-base sm:text-lg text-white/80 max-w-2xl mx-auto mb-4${formUp ? " lg:mx-0" : ""}`}>
             {course.tagline}
+          </p>
+          {/* 2026-12-01: "nursing admission 2026" (738 mobile impressions) lands on the Post Basic and B.Sc
+              pages; the all-courses hub is the page that answers it, so each course page points there. */}
+          <p className={`text-sm text-white/80 max-w-2xl mx-auto mb-8${formUp ? " lg:mx-0" : ""}`}>
+            <Link href="/admissions" className="underline hover:text-white">
+              Nursing admission 2026-27 - all courses (B.Sc, M.Sc, Post Basic)
+            </Link>
           </p>
           <a
             href={APPLY_URL}
