@@ -1202,6 +1202,17 @@ export default function PBScNursing() {
               <strong>{PB_TOTALS.colleges} colleges</strong> with <strong>{PB_TOTALS.seats.toLocaleString("en-IN")} sanctioned seats</strong>;{" "}
               {PB_TOTALS.government} of them are government colleges. It is the latest Post Basic list on the university website (checked {PB_SOURCE.checked}), so confirm this year&apos;s seats with the college before you apply.
             </p>
+            {/* 2026-12-01: "post bsc nursing colleges in tamilnadu" - the university's PDF, one tap away. */}
+            <p className="mb-6">
+              <a
+                href={PB_SOURCE.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center min-h-[44px] px-4 py-2 rounded-md bg-[#006837] text-white text-sm font-semibold hover:bg-[#004d29]"
+              >
+                Download the official Post Basic B.Sc Nursing college list (TNMGRMU PDF)
+              </a>
+            </p>
             <div className="rounded-2xl border border-[#7cb983]/40 bg-[#FBFBEE] p-5 sm:p-7 mb-6">
               <h3 className="text-xl font-bold text-gray-900 mb-3">JKKN College of Nursing and Research in this list</h3>
               <ul className="space-y-2 text-gray-800">
