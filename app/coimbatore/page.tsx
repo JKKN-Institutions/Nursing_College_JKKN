@@ -7,6 +7,8 @@ import { CityFaqAccordion } from "@/components/CityFaqAccordion";
 import Image from "next/image";
 import BlogEnquiryBox from "@/components/lead/BlogEnquiryBox";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import DistrictCollegeList from "@/components/DistrictCollegeList";
+import { requireTnDistrict } from "@/data/tn-nursing-colleges-2026-27";
 import {
   CheckCircleIcon,
   HeartIcon,
@@ -28,6 +30,10 @@ import {
   PhoneIcon,
 } from "@heroicons/react/24/outline";
 
+
+// 2026-12-01: the university's own Coimbatore list (TNMGRMU 10.10.2026) - the same block as Salem,
+// Namakkal and Erode. "coimbatore nursing college list" is this page's top query (1,045 mobile impr / 90 d).
+const COIMBATORE_BSCN = requireTnDistrict("Coimbatore");
 
 const faqs = [
   {
@@ -516,6 +522,14 @@ export default function CoimbatorePage() {
               </p>
             </div>
           </div>
+        </section>
+
+        <DistrictCollegeList list={COIMBATORE_BSCN} distanceKm={113} viaRoad="on NH-544" />
+        <section className="bg-white pb-10 px-4">
+          <p className="max-w-3xl mx-auto text-sm sm:text-base text-gray-700 leading-relaxed text-center">
+            Looking for Post Basic B.Sc (Post B.Sc) Nursing instead? Every Post Basic college in Tamil Nadu is listed on our{" "}
+            <a href="/pbsc-nursing" className="text-[#0b6d41] font-semibold underline">Post Basic B.Sc Nursing page</a>.
+          </p>
         </section>
 
         {/* ── Why Choose Section ────────────────────────────────────── */}
