@@ -10,8 +10,11 @@ import { courseList, NEXT_CYCLE, DATES_SOURCE } from "@/data/courseWiseAdmission
 import BrochureWhatsAppLink from "@/components/lead/BrochureWhatsAppLink";
 
 export const metadata: Metadata = {
-  title: "Admissions 2026 | Sresakthimayeil Institute Of Nursing And Research, Tamil Nadu",
-  description: "Apply for B.Sc Nursing, M.Sc Nursing, and Post Basic B.Sc Nursing at Sresakthimayeil Institute Of Nursing And Research. Merit-based admission. INC approved. Scholarships available.",
+  // 2026-12-01: "nursing admission 2026" (738 mobile impressions, 9.2) landed on two course pages; this
+  // hub is the all-courses answer. Title said "Admissions 2026" + the legal name (82 chars, cut by Google);
+  // brand per the 2026-09-21 lock.
+  title: "Nursing Admission 2026-27: B.Sc, M.Sc, Post Basic | JKKN",
+  description: "Nursing admission 2026-27 at JKKN College of Nursing and Research, Komarapalayam: B.Sc, M.Sc and Post Basic B.Sc - eligibility, fees, official dates, apply.",
 };
 
 // DEP-12, 2026-08-07: moved here from app/admissions/layout.tsx. In the layout these
