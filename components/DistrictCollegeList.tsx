@@ -2,6 +2,12 @@ import { AcademicCapIcon, BuildingLibraryIcon, MapPinIcon } from "@heroicons/rea
 import type { TnDistrict } from "@/data/tn-nursing-colleges-2026-27";
 import { JKKN_CODE, TN_SOURCE } from "@/data/tn-nursing-colleges-2026-27";
 
+// The university's own PDF behind TN_SOURCE (checked 200 application/pdf on 2026-12-01). Kept here, not in
+// the generated data file, so a regeneration does not drop it. "<district> nursing college list pdf"
+// queries ask for this file.
+const TNMGRMU_BSCN_PDF =
+  "https://www.tnmgrmu.ac.in/wp-content/uploads/2026/10/Updated-BSCN-Colleges-2026-2027-10.10.2026.pdf";
+
 type Props = {
   list: TnDistrict;
   /** road distance from this campus to the district's main town, in km */
@@ -146,6 +152,17 @@ export default function DistrictCollegeList({
           Listed alphabetically, not ranked. Source: {TN_SOURCE.label}. Sanctioned intake can
           change between academic years — confirm with the college before you apply. Every district:{" "}
           <a href="/nursing-colleges-in-tamil-nadu" className="text-[#006837] font-semibold hover:underline">all 288 B.Sc Nursing colleges in Tamil Nadu</a>.
+        </p>
+
+        <p className="mt-4">
+          <a
+            href={TNMGRMU_BSCN_PDF}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center min-h-[44px] px-4 py-2 rounded-md bg-[#006837] text-white text-sm font-semibold hover:bg-[#004d29]"
+          >
+            Download the official B.Sc Nursing college list (TNMGRMU PDF)
+          </a>
         </p>
 
         <div className="mt-8 rounded-xl border-l-4 border-[#006837] bg-[#FBFBEE] p-5 sm:p-6">
