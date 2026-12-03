@@ -1,5 +1,6 @@
 import { cache } from 'react';
 import { MYJKKN_URL } from '@/lib/blog/config';
+import { withFactCorrections } from '@/lib/blog/fact-corrections';
 
 /**
  * Server-only: import this from server components and route handlers, never from a client component.
@@ -98,7 +99,7 @@ function toSitePost(p: ApiPost): SitePost {
     tags: p.tags.length ? p.tags.join(', ') : null,
     read_time: p.read_time_minutes ? `${p.read_time_minutes} min read` : null,
     meta_description: p.seo.description,
-    content: p.content_html ?? '',
+    content: withFactCorrections(p.slug, p.content_html ?? ''),
     sections: null,
     allow_comments: p.allow_comments,
     seo: p.seo,
