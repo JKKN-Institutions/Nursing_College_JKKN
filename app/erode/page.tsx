@@ -71,6 +71,10 @@ const faqs = [
     a: "JKKN College of Nursing and Research near Erode offers B.Sc Nursing (4 years, 60 seats), M.Sc Nursing (2 years, 25 seats), and Post Basic B.Sc Nursing (2 years, 50 seats). All programmes are INC approved and affiliated to The Tamil Nadu Dr. M.G.R. Medical University, Chennai.",
   },
   {
+    q: "Nandha or Vellalar College of Nursing: which is better?",
+    a: "There is no official ranking between the two, so put JKKN College of Nursing and Research beside them: 60 B.Sc Nursing seats, 18 km from Erode, with clinical training at four affiliated hospitals. On the university's 2026-27 list Nandha has 100 sanctioned seats and Vellalar 60. Ask each college which hospital you will train in.",
+  },
+  {
     q: "What is the fee structure for B.Sc Nursing near Erode?",
     a: "Fee structures for B.Sc Nursing at JKKN College of Nursing and Research are competitive and follow Tamil Nadu government and university norms. For the latest fee details for the 2026-27 academic year, contact the admission office at +91 93458 55001 or visit https://nursing.sresakthimayeil.jkkn.ac.in/",
   },

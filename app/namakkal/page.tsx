@@ -64,6 +64,10 @@ const faqs = [
     a: "Yes, graduates from JKKN College of Nursing and Research are eligible for international nursing careers. With an INC-approved B.Sc Nursing degree, you can appear for licensing exams like HAAD/DHA (Gulf), NMC-CBT (UK), NCLEX (US), or AHPRA (Australia).",
   },
   {
+    q: "Excel or Paavai nursing college: which is better?",
+    a: "There is no official ranking between the two, so put JKKN College of Nursing and Research beside them: 60 B.Sc Nursing seats in the same district, with clinical training at four affiliated hospitals in Erode. On the university's 2026-27 list Excel has 100 sanctioned seats and Paavai 60. Ask each college which hospital you will train in.",
+  },
+  {
     q: "Does the institute have hostel for girls?",
     a: "Yes, JKKN College of Nursing and Research provides a separate, secure hostel for women learners with 24/7 security, mess facility, and warden supervision. Hostel accommodation is available for learners from all cities.",
   },

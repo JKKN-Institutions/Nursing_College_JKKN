@@ -56,6 +56,10 @@ const config: CityPageConfig = {
       a: "JKKN College of Nursing and Research near Tiruchengode offers B.Sc Nursing (4 years, 60 seats), M.Sc Nursing (2 years, 25 seats), and Post Basic B.Sc Nursing (2 years, 50 seats). All programmes are INC approved and affiliated to The Tamil Nadu Dr. M.G.R. Medical University, Chennai.",
     },
     {
+      q: "Vivekanandha or K.S.Rangasamy College of Nursing: which is better?",
+      a: "There is no official ranking between the two, so put JKKN College of Nursing and Research beside them: 60 B.Sc Nursing seats, 22 km from Tiruchengode, with clinical training at four affiliated hospitals in Erode. On the university's 2026-27 list Vivekanandha has 100 sanctioned seats and K.S.Rangasamy 60. Ask each college which hospital you will train in.",
+    },
+    {
       q: "Is NEET required for B.Sc Nursing?",
       a: "No, NEET is not required for B.Sc Nursing in Tamil Nadu. Admission is merit-based on the 10+2 marks in Physics, Chemistry and Biology, normalised to a base of 200 by the Tamil Nadu Selection Committee. Contact the admission office for the current year's dates.",
     },
