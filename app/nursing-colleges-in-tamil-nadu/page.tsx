@@ -317,10 +317,25 @@ export default function TamilNaduNursingCollegesPage() {
                   <dd className="text-gray-900">Approved by the Indian Nursing Council (INC)</dd>
                 </div>
                 <div className="sm:col-span-2">
+                  <dt className="text-xs uppercase tracking-wide text-gray-500">Clinical training</dt>
+                  <dd className="text-gray-900">Four affiliated hospitals in Erode, including Government Headquarters Hospital</dd>
+                </div>
+                <div className="sm:col-span-2">
                   <dt className="text-xs uppercase tracking-wide text-gray-500">Placement</dt>
                   <dd className="text-gray-900">98%: 58 of 59 graduates placed in 2024-25 (NIRF 2026)</dd>
                 </div>
               </dl>
+              <div className="mt-5 flex flex-wrap items-center gap-3">
+                <a
+                  href="/admissions/bsc-nursing"
+                  className="inline-flex items-center justify-center rounded-lg bg-[#006837] px-5 py-3 text-sm sm:text-base font-semibold text-white hover:bg-[#002309]"
+                >
+                  See B.Sc Nursing admission at JKKN
+                </a>
+                <a href="/clinical-hospital" className="text-sm sm:text-base text-[#006837] font-semibold hover:underline">
+                  Hospitals our students train in
+                </a>
+              </div>
               <p className="text-xs text-gray-500 mt-4">
                 Seats and code: {TN_SOURCE.label}. Placement: NIRF 2026 data submitted by the college. This card is about JKKN only; the table below is not a ranking.
               </p>
