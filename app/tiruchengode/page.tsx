@@ -26,7 +26,7 @@ const config: CityPageConfig = {
   ],
   whyHeading: "Why Tiruchengode Learners Choose JKKN — Same-District Nursing College",
   whyIntro:
-    "JKKN College of Nursing and Research is in Komarapalayam, the neighbouring taluk of the same Namakkal district — just 22 km from Tiruchengode. INC approved, NAAC accredited (B++), hospital-attached, and easy to commute daily.",
+    "JKKN College of Nursing and Research is in Komarapalayam, the neighbouring taluk of the same Namakkal district — just 22 km from Tiruchengode. INC approved, NAAC accredited (B++), clinical training at four affiliated hospitals in Erode, and easy to commute daily.",
   commuteDesc:
     "Just 22 km from Tiruchengode via the direct Komarapalayam road —about 30-40 minutes by bus or two-wheeler.",
   programmesHeading: "Nursing Courses Available for Tiruchengode Learners",

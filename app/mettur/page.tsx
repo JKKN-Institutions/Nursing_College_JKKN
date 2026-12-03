@@ -26,7 +26,7 @@ const config: CityPageConfig = {
   ],
   whyHeading: "Why Mettur Learners Choose JKKN",
   whyIntro:
-    "JKKN College of Nursing and Research is about 48 km from Mettur — close enough for easy weekend trips home, far enough for a focused residential campus life. INC approved, NAAC accredited (B++), hospital-attached, with secure separate hostels.",
+    "JKKN College of Nursing and Research is about 48 km from Mettur — close enough for easy weekend trips home, far enough for a focused residential campus life. INC approved, NAAC accredited (B++), clinical training at four affiliated hospitals in Erode, with secure separate hostels.",
   commuteDesc:
     "About 48 km from Mettur (about 1 hour) via Bhavani. Hostel stay with weekend trips home is the popular choice; day travel is possible from nearer blocks.",
   programmesHeading: "Nursing Courses Available for Mettur Learners",

@@ -26,7 +26,7 @@ const config: CityPageConfig = {
   ],
   whyHeading: "Why Sathyamangalam Learners Choose JKKN",
   whyIntro:
-    "JKKN College of Nursing and Research is about 66 km from Sathyamangalam — a hostel-friendly distance with weekend travel home via Gobichettipalayam. INC approved, NAAC accredited (B++), hospital-attached, with secure separate hostels.",
+    "JKKN College of Nursing and Research is about 66 km from Sathyamangalam — a hostel-friendly distance with weekend travel home via Gobichettipalayam. INC approved, NAAC accredited (B++), clinical training at four affiliated hospitals in Erode, with secure separate hostels.",
   commuteDesc:
     "About 66 km from Sathyamangalam (about 1.5 hours) via Gobichettipalayam and Bhavani. Hostel stay with weekend trips home is the popular choice.",
   programmesHeading: "Nursing Courses Available for Sathyamangalam Learners",

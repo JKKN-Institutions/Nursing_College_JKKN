@@ -26,7 +26,7 @@ const config: CityPageConfig = {
   ],
   whyHeading: "Why Gobichettipalayam Learners Choose JKKN",
   whyIntro:
-    "JKKN College of Nursing and Research is about 38 km from Gobichettipalayam via Bhavani — close enough for weekend trips home, far enough to enjoy full campus life. INC approved, NAAC accredited (B++), hospital-attached, with secure hostels.",
+    "JKKN College of Nursing and Research is about 38 km from Gobichettipalayam via Bhavani — close enough for weekend trips home, far enough to enjoy full campus life. INC approved, NAAC accredited (B++), clinical training at four affiliated hospitals in Erode, with secure hostels.",
   commuteDesc:
     "About 38 km from Gobi via the Bhavani road (about 45 minutes). Hostel stay with easy weekend travel home is the popular choice.",
   programmesHeading: "Nursing Courses Available for Gobichettipalayam Learners",

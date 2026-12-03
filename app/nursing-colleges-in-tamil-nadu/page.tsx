@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     q: "Which is the best nursing college in Tamil Nadu?",
-    a: `There is no single best one, and any list that ranks them is someone's opinion rather than a published measure. The Tamil Nadu Dr. M.G.R. Medical University publishes which colleges are approved and how many seats each is sanctioned — it does not publish a quality ranking of the ${TN_TOTALS.colleges} colleges. Four things are worth comparing and you can check all four yourself: whether the college has its own attached teaching hospital and from which year clinical postings start; the sanctioned intake, because a smaller batch means less competition for the same ward; whether it is government (only ${TN_TOTALS.government} of the ${TN_TOTALS.colleges} are) or self-financing, since the fee difference is large; and the daily journey from your home, measured at the hour you would actually travel.`,
+    a: `There is no single best one, and any list that ranks them is someone's opinion rather than a published measure. The Tamil Nadu Dr. M.G.R. Medical University publishes which colleges are approved and how many seats each is sanctioned — it does not publish a quality ranking of the ${TN_TOTALS.colleges} colleges. Four things are worth comparing and you can check all four yourself: which hospital you will be posted to and from which year clinical postings start; the sanctioned intake, because a smaller batch means less competition for the same ward; whether it is government (only ${TN_TOTALS.government} of the ${TN_TOTALS.colleges} are) or self-financing, since the fee difference is large; and the daily journey from your home, measured at the hour you would actually travel.`,
   },
   {
     q: "Which nursing colleges in Tamil Nadu are INC approved?",
@@ -185,7 +185,7 @@ export default function TamilNaduNursingCollegesPage() {
             <ol className="space-y-4 mb-6">
               {[
                 {
-                  h: "An attached teaching hospital",
+                  h: "Which hospital you will train in",
                   b: "Clinical postings are the course. Ask which hospital you will be posted to, whether it is on the same campus, and from which year postings start.",
                 },
                 {

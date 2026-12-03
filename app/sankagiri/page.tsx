@@ -26,7 +26,7 @@ const config: CityPageConfig = {
   ],
   whyHeading: "Why Sankagiri Learners Choose JKKN — Straight Down NH-544",
   whyIntro:
-    "JKKN College of Nursing and Research is just 17 km from Sankagiri along NH-544 — a single-road, 30-minute commute. INC approved, NAAC accredited (B++), hospital-attached, with both day-scholar and hostel options.",
+    "JKKN College of Nursing and Research is just 17 km from Sankagiri along NH-544 — a single-road, 30-minute commute. INC approved, NAAC accredited (B++), clinical training at four affiliated hospitals in Erode, with both day-scholar and hostel options.",
   commuteDesc:
     "17 km straight along NH-544 — about 20-30 minutes, with frequent highway buses between Sankagiri and Komarapalayam.",
   programmesHeading: "Nursing Courses Available for Sankagiri Learners",

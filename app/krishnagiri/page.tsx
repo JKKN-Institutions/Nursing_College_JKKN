@@ -26,7 +26,7 @@ const config: CityPageConfig = {
   ],
   whyHeading: "Why Krishnagiri Learners Choose JKKN",
   whyIntro:
-    "JKKN College of Nursing and Research is around 163 km from Krishnagiri via the NH-44/NH-544 corridor — a Tamil Nadu option with TNMGRMU affiliation and state counselling, instead of crossing into Karnataka. INC approved, NAAC accredited (B++), hospital-attached, with secure hostels.",
+    "JKKN College of Nursing and Research is around 163 km from Krishnagiri via the NH-44/NH-544 corridor — a Tamil Nadu option with TNMGRMU affiliation and state counselling, instead of crossing into Karnataka. INC approved, NAAC accredited (B++), clinical training at four affiliated hospitals in Erode, with secure hostels.",
   commuteDesc:
     "Around 163 km via Salem (about 3 hours) on the NH-44/NH-544 corridor. Hostel stay with holiday travel home is the standard choice.",
   programmesHeading: "Nursing Courses Available for Krishnagiri Learners",

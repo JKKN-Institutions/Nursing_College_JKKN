@@ -26,7 +26,7 @@ const config: CityPageConfig = {
   ],
   whyHeading: "Why Rasipuram Learners Choose JKKN — Same-District Nursing College",
   whyIntro:
-    "JKKN College of Nursing and Research at Komarapalayam is in the same Namakkal district as Rasipuram — about 60 km via Tiruchengode. INC approved, NAAC accredited (B++), hospital-attached, with secure hostels and easy weekend travel home.",
+    "JKKN College of Nursing and Research at Komarapalayam is in the same Namakkal district as Rasipuram — about 60 km via Tiruchengode. INC approved, NAAC accredited (B++), clinical training at four affiliated hospitals in Erode, with secure hostels and easy weekend travel home.",
   commuteDesc:
     "About 60 km from Rasipuram via Tiruchengode (about 1 to 1.5 hours). Hostel stay with weekend trips home is the popular choice.",
   programmesHeading: "Nursing Courses Available for Rasipuram Learners",

@@ -26,7 +26,7 @@ const config: CityPageConfig = {
   ],
   whyHeading: "Why Kangeyam Learners Choose JKKN",
   whyIntro:
-    "JKKN College of Nursing and Research is about 72 km from Kangeyam — a hostel-friendly distance with easy weekend travel home via Erode. INC approved, NAAC accredited (B++), hospital-attached, with secure separate hostels.",
+    "JKKN College of Nursing and Research is about 72 km from Kangeyam — a hostel-friendly distance with easy weekend travel home via Erode. INC approved, NAAC accredited (B++), clinical training at four affiliated hospitals in Erode, with secure separate hostels.",
   commuteDesc:
     "About 72 km from Kangeyam (about 1 to 1.5 hours) via Erode. Hostel stay with weekend trips home is the popular choice.",
   programmesHeading: "Nursing Courses Available for Kangeyam Learners",

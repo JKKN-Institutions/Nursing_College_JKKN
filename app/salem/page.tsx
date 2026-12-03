@@ -37,7 +37,7 @@ const SALEM_BSCN = requireTnDistrict("Salem");
 const faqs = [
   {
     q: "Which is the best nursing college in Salem?",
-    a: "There is no single best one. The Tamil Nadu Dr. M.G.R. Medical University publishes which colleges are approved and how many seats each is sanctioned — Salem district has 17 B.Sc Nursing colleges with 1,170 sanctioned seats for 2026-2027 — but it publishes no quality ranking of them. Compare four things you can check yourself: whether the college has its own attached teaching hospital and from which year postings start, the sanctioned intake (40 to 100 seats across the district), whether it is government (1 of the 17 is — Government Mohan Kumaramangalam Medical College, 70 seats) or self-financing, and the daily journey from your home. JKKN College of Nursing and Research is not one of the 17: it is in Komarapalayam, Namakkal district, about 57 km from Salem.",
+    a: "There is no single best one. The Tamil Nadu Dr. M.G.R. Medical University publishes which colleges are approved and how many seats each is sanctioned — Salem district has 17 B.Sc Nursing colleges with 1,170 sanctioned seats for 2026-2027 — but it publishes no quality ranking of them. Compare four things you can check yourself: which hospital you will be posted to and from which year postings start, the sanctioned intake (40 to 100 seats across the district), whether it is government (1 of the 17 is — Government Mohan Kumaramangalam Medical College, 70 seats) or self-financing, and the daily journey from your home. JKKN College of Nursing and Research is not one of the 17: it is in Komarapalayam, Namakkal district, about 57 km from Salem.",
   },
   {
     q: "How many B.Sc Nursing colleges are there in Salem district?",

@@ -26,7 +26,7 @@ const config: CityPageConfig = {
   ],
   whyHeading: "Why Bhavani Learners Choose JKKN — Just Across the Cauvery Bridge",
   whyIntro:
-    "For Bhavani learners, JKKN College of Nursing and Research is an INC-approved, NAAC-accredited (B++) nursing institute just across the Cauvery bridge in Komarapalayam, about 8 km away. Day-scholar friendly, hospital-attached, with 98% placement rate (2024-25: 58 of 59 graduates placed, NIRF 2026).",
+    "For Bhavani learners, JKKN College of Nursing and Research is an INC-approved, NAAC-accredited (B++) nursing institute just across the Cauvery bridge in Komarapalayam, about 8 km away. Day-scholar friendly, clinical training at four affiliated hospitals in Erode, with 98% placement rate (2024-25: 58 of 59 graduates placed, NIRF 2026).",
   commuteDesc:
     "Just 8 km from Bhavani across the Cauvery bridge — a about 10-15 minutes commute makes day-scholar study easy.",
   programmesHeading: "Nursing Courses Available for Bhavani Learners",

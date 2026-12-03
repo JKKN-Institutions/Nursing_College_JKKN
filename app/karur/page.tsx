@@ -26,7 +26,7 @@ const config: CityPageConfig = {
   ],
   whyHeading: "Why Karur Learners Choose JKKN",
   whyIntro:
-    "JKKN College of Nursing and Research is about 84 km from Karur — a hostel-friendly distance with easy weekend travel home via Namakkal or Erode. INC approved, NAAC accredited (B++), hospital-attached, with secure separate hostels.",
+    "JKKN College of Nursing and Research is about 84 km from Karur — a hostel-friendly distance with easy weekend travel home via Namakkal or Erode. INC approved, NAAC accredited (B++), clinical training at four affiliated hospitals in Erode, with secure separate hostels.",
   commuteDesc:
     "About 84 km from Karur (about 1.5 hours) via Namakkal-Tiruchengode or Erode. Hostel stay with weekend trips home is the popular choice.",
   programmesHeading: "Nursing Courses Available for Karur Learners",

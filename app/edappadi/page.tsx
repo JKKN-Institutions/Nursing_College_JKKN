@@ -26,7 +26,7 @@ const config: CityPageConfig = {
   ],
   whyHeading: "Why Edappadi Learners Choose JKKN",
   whyIntro:
-    "JKKN College of Nursing and Research is about 32 km from Edappadi — close enough for daily commute, with secure hostels for those who prefer campus stay. INC approved, NAAC accredited (B++), hospital-attached.",
+    "JKKN College of Nursing and Research is about 32 km from Edappadi — close enough for daily commute, with secure hostels for those who prefer campus stay. INC approved, NAAC accredited (B++), clinical training at four affiliated hospitals in Erode.",
   commuteDesc:
     "About 32 km from Edappadi (about 30-40 minutes) via Sankagiri. Day travel and hostel stay are both practical options.",
   programmesHeading: "Nursing Courses Available for Edappadi Learners",

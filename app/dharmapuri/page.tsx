@@ -26,7 +26,7 @@ const config: CityPageConfig = {
   ],
   whyHeading: "Why Dharmapuri Learners Choose JKKN",
   whyIntro:
-    "JKKN College of Nursing and Research is around 111 km from Dharmapuri via Salem — a well-connected hostel option for a district with limited nursing colleges of its own. INC approved, NAAC accredited (B++), hospital-attached, with secure separate hostels.",
+    "JKKN College of Nursing and Research is around 111 km from Dharmapuri via Salem — a well-connected hostel option for a district with limited nursing colleges of its own. INC approved, NAAC accredited (B++), clinical training at four affiliated hospitals in Erode, with secure separate hostels.",
   commuteDesc:
     "Around 111 km from Dharmapuri via Salem (about 2 hours). Hostel stay with weekend travel home via the Salem route is the popular choice.",
   programmesHeading: "Nursing Courses Available for Dharmapuri Learners",

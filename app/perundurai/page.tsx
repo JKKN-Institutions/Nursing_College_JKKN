@@ -26,7 +26,7 @@ const config: CityPageConfig = {
   ],
   whyHeading: "Why Perundurai Learners Choose JKKN",
   whyIntro:
-    "JKKN College of Nursing and Research is about 35 km from Perundurai on the same NH-544 corridor — an easy hour via Erode. INC approved, NAAC accredited (B++), hospital-attached, with secure separate hostels.",
+    "JKKN College of Nursing and Research is about 35 km from Perundurai on the same NH-544 corridor — an easy hour via Erode. INC approved, NAAC accredited (B++), clinical training at four affiliated hospitals in Erode, with secure separate hostels.",
   commuteDesc:
     "About 35 km from Perundurai (about 30-40 minutes) via Erode on NH-544. Hostel stay with weekend trips home is the popular choice; day travel is also possible.",
   programmesHeading: "Nursing Courses Available for Perundurai Learners",

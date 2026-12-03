@@ -26,7 +26,7 @@ const config: CityPageConfig = {
   ],
   whyHeading: "Why Attur Learners Choose JKKN",
   whyIntro:
-    "JKKN College of Nursing and Research is about 109 km from Attur — a hostel-first choice with straightforward travel home via Salem. INC approved, NAAC accredited (B++), hospital-attached, with secure separate hostels.",
+    "JKKN College of Nursing and Research is about 109 km from Attur — a hostel-first choice with straightforward travel home via Salem. INC approved, NAAC accredited (B++), clinical training at four affiliated hospitals in Erode, with secure separate hostels.",
   commuteDesc:
     "About 109 km from Attur (about 1.5 hours) via Salem and NH-544. Hostel stay with trips home on holidays is the popular choice.",
   programmesHeading: "Nursing Courses Available for Attur Learners",

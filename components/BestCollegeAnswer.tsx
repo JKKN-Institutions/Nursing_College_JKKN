@@ -26,7 +26,7 @@ export default function BestCollegeAnswer({ list, distanceKm, ownDistrict = fals
 
   const criteria = [
     {
-      head: "An attached teaching hospital",
+      head: "Which hospital you will train in",
       body:
         "Clinical postings are the course. Ask which hospital you will be posted to, whether it is on the same campus, and from which year postings start.",
     },
