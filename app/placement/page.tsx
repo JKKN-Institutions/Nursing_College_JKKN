@@ -99,6 +99,10 @@ const faqData = [
     a: "The placement cell gives guidance on the licence exam and paperwork each country needs - for example OET/IELTS for the UK, NCLEX-RN for the USA, DHA/HAAD for the UAE and PROMETRIC for Saudi Arabia. The college does not publish placement figures for abroad; please ask the placement cell what support is offered for your batch.",
   },
   {
+    q: "How can I check a nursing college's placement claim before joining?",
+    a: "Ask for the last batch's numbers in writing: how many graduated, how many got jobs and in which hospitals, then compare them with the college's NIRF data. JKKN College of Nursing and Research reports 58 of 59 B.Sc Nursing graduates placed in 2024-25, at a median salary of Rs 3,60,000, in its NIRF 2026 submission.",
+  },
+  {
     q: "What placement support does JKKN provide to nursing learners?",
     a: "JKKN provides comprehensive placement support including: dedicated placement cell, professional resume building with faculty guidance, soft skills and communication training, mock interviews with clinical and HR panels, campus recruitment drives, guidance on international licence exams (NCLEX, OET, IELTS, DHA, HAAD, PROMETRIC), and post-placement follow-up.",
   },
