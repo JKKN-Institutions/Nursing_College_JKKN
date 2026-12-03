@@ -125,33 +125,49 @@ export default function FeeStructure() {
             <h2 className="text-2xl sm:text-3xl font-bold text-[#0b7845] mb-2">
               Hostel & Accommodation Fees
             </h2>
-            <p className="text-gray-600 mb-8">On-campus accommodation options with food and basic amenities included.</p>
+            <p className="text-gray-600 mb-8">Same fee for girls and boys, in separate hostels. Room and mess are charged separately.</p>
             <div className="overflow-x-auto rounded-lg shadow-sm border border-gray-200">
               <table className="min-w-full text-sm sm:text-base">
                 <thead>
                   <tr className="bg-[#006837] text-white">
-                    <th className="px-5 py-4 text-left font-semibold">Accommodation Type</th>
+                    <th className="px-5 py-4 text-left font-semibold">Room / Mess</th>
                     <th className="px-5 py-4 text-left font-semibold">Annual Fee</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr className="border-b border-gray-100 hover:bg-[#f0f9f4] transition-colors">
-                    <td className="px-5 py-4 font-medium text-gray-800">Hostel (Shared Room — 3/4 Sharing)</td>
-                    <td className="px-5 py-4 text-[#006837] font-bold">₹60,000</td>
+                    <td className="px-5 py-4 font-medium text-gray-800">Classic Room</td>
+                    <td className="px-5 py-4 text-[#006837] font-bold">₹27,500</td>
                   </tr>
                   <tr className="border-b border-gray-100 bg-[#fafff8] hover:bg-[#f0f9f4] transition-colors">
-                    <td className="px-5 py-4 font-medium text-gray-800">Hostel (Double Sharing)</td>
-                    <td className="px-5 py-4 text-[#006837] font-bold">₹75,000</td>
+                    <td className="px-5 py-4 font-medium text-gray-800">Deluxe Room</td>
+                    <td className="px-5 py-4 text-[#006837] font-bold">₹35,000</td>
                   </tr>
                   <tr className="border-b border-gray-100 hover:bg-[#f0f9f4] transition-colors">
-                    <td className="px-5 py-4 font-medium text-gray-800">Mess / Food Charges</td>
-                    <td className="px-5 py-4 text-gray-600 italic">Included in hostel fee</td>
+                    <td className="px-5 py-4 font-medium text-gray-800">Deluxe Plus Room</td>
+                    <td className="px-5 py-4 text-[#006837] font-bold">₹37,500</td>
+                  </tr>
+                  <tr className="border-b border-gray-100 bg-[#fafff8] hover:bg-[#f0f9f4] transition-colors">
+                    <td className="px-5 py-4 font-medium text-gray-800">Premium Room</td>
+                    <td className="px-5 py-4 text-[#006837] font-bold">₹42,500</td>
+                  </tr>
+                  <tr className="border-b border-gray-100 hover:bg-[#f0f9f4] transition-colors">
+                    <td className="px-5 py-4 font-medium text-gray-800">Premium Room + AC</td>
+                    <td className="px-5 py-4 text-[#006837] font-bold">₹72,500</td>
+                  </tr>
+                  <tr className="border-b border-gray-100 bg-[#fafff8] hover:bg-[#f0f9f4] transition-colors">
+                    <td className="px-5 py-4 font-medium text-gray-800">Classic Mess</td>
+                    <td className="px-5 py-4 text-[#006837] font-bold">₹42,500</td>
+                  </tr>
+                  <tr className="border-b border-gray-100 hover:bg-[#f0f9f4] transition-colors">
+                    <td className="px-5 py-4 font-medium text-gray-800">Premium Mess</td>
+                    <td className="px-5 py-4 text-[#006837] font-bold">₹62,500</td>
                   </tr>
                 </tbody>
               </table>
             </div>
             <p className="mt-4 text-sm text-gray-500 italic">
-              Hostel fee includes food, accommodation, and basic amenities. Separate charges apply for AC rooms where available.
+              Example: Classic Room with Classic Mess is ₹70,000 a year.
             </p>
           </div>
         </section>

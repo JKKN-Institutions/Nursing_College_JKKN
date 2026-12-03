@@ -61,10 +61,11 @@ export const coursesAdmission: Record<CourseKey, CourseAdmission> = {
       { label: "Tuition Fee (Male – MQ)", value: "₹1,75,000 / year" },
       { label: "Government Quota Fee", value: "As Per Government Norm" },
       // 2026-12-01: hostel / examination / one-time rows now copy the college's own /fee-structure page
-      // (hostel 60,000 or 75,000 with mess; examination fee as per university notification; admission
+      // (hostel and mess: MyJKKN Fee Config, 2026-12-03; examination fee as per university notification; admission
       // processing 5,000; caution deposit 5,000; library & lab in tuition). The old ranges (hostel 65-85k,
       // exam 15-20k, thesis 10k, kits 6k, uniform 5k) appeared in no fee document.
-      { label: "Hostel incl. mess (optional)", value: "₹60,000 / year (3-4 sharing) · ₹75,000 / year (double)" },
+      { label: "Hostel Room (optional)", value: "₹27,500 – ₹72,500 / year, by room type" },
+      { label: "Mess (optional)", value: "₹42,500 or ₹62,500 / year" },
       { label: "Examination Fee", value: "As per university notification" },
       { label: "Admission Processing Fee (one-time)", value: "₹5,000" },
       { label: "Caution Deposit (refundable)", value: "₹5,000" },
@@ -160,7 +161,7 @@ export const coursesAdmission: Record<CourseKey, CourseAdmission> = {
     ],
     faqs: [
       { q: "Is NEET required for B.Sc Nursing admission?", a: "No. NEET is not required for B.Sc Nursing in Tamil Nadu. Admission is merit-based on the 10+2 marks in Physics, Chemistry and Biology, normalised to a base of 200 by the Tamil Nadu Selection Committee, per the Government of Tamil Nadu prospectus for the 2026-27 session. JKKN College of Nursing and Research, Komarapalayam, admits to its 60 B.Sc Nursing seats this way." },
-      { q: "What is the B.Sc Nursing fee structure at JKKN?", a: "Management Quota annual tuition is ₹1,50,000 for female candidates and ₹1,75,000 for male candidates. Government Quota fees are As Per Government Norm. Hostel with mess is ₹60,000 a year (3-4 sharing) or ₹75,000 (double); the examination fee is as per the university notification; there is a one-time ₹5,000 admission processing fee and a ₹5,000 refundable caution deposit." },
+      { q: "What is the B.Sc Nursing fee structure at JKKN?", a: "Management Quota annual tuition is ₹1,50,000 for female candidates and ₹1,75,000 for male candidates. Government Quota fees are As Per Government Norm. Hostel room is ₹27,500 to ₹72,500 a year; mess is separate, ₹42,500 or ₹62,500 a year. The examination fee is as per the university notification; there is a one-time ₹5,000 admission processing fee and a ₹5,000 refundable caution deposit." },
       { q: "What is the eligibility for B.Sc Nursing?", a: "Candidates must have passed 10+2 with Physics, Chemistry, Biology, and English with a minimum aggregate of 45% (40% for BC/BCM/MBC & DNC and SC/SCA/ST). NEET is NOT required. Applicants must have completed 17 years of age as on 31st December of the admission year." },
       { q: "How many B.Sc Nursing seats are available at JKKN?", a: "60 seats are available for B.Sc Nursing — split across Government Quota (filled via TN state counselling) and Management Quota (filled directly by the institution on academic merit)." },
       { q: "What is the difference between Government Quota and Management Quota?", a: "Government Quota (GQ) seats are filled through Tamil Nadu state counselling on a merit list built from 10+2 marks, with fees As Per Government Norm. Management Quota (MQ) seats are filled directly by JKKN on academic merit, with institutional fee structure." },
@@ -199,14 +200,15 @@ export const coursesAdmission: Record<CourseKey, CourseAdmission> = {
     feeShort: "₹75,000 – ₹1,00,000/yr by specialisation (MQ)",
     feeDetailed: [
       // 2026-12-01: hostel / examination / one-time rows now copy the college's own /fee-structure page
-      // (hostel 60,000 or 75,000 with mess; examination fee as per university notification; admission
+      // (hostel and mess: MyJKKN Fee Config, 2026-12-03; examination fee as per university notification; admission
       // processing 5,000; caution deposit 5,000; library & lab in tuition). The old ranges (hostel 65-85k,
       // exam 15-20k, thesis 10k, kits 6k, uniform 5k) appeared in no fee document.
       { label: "Medical Surgical Nursing (Management Quota)", value: "₹1,00,000 / year" },
       { label: "Obstetrics & Gynaecological Nursing (Management Quota)", value: "₹80,000 / year" },
       { label: "Psychiatric, Child Health or Community Health Nursing (Management Quota)", value: "₹75,000 / year each" },
       { label: "Government Quota Fee", value: "As Per Government Norm" },
-      { label: "Hostel incl. mess (optional)", value: "₹60,000 / year (3-4 sharing) · ₹75,000 / year (double)" },
+      { label: "Hostel Room (optional)", value: "₹27,500 – ₹72,500 / year, by room type" },
+      { label: "Mess (optional)", value: "₹42,500 or ₹62,500 / year" },
       { label: "Examination Fee", value: "As per university notification" },
       { label: "Admission Processing Fee (one-time)", value: "₹5,000" },
       { label: "Caution Deposit (refundable)", value: "₹5,000" },
@@ -298,7 +300,7 @@ export const coursesAdmission: Record<CourseKey, CourseAdmission> = {
       // 2026-12-01: "msc nursing government colleges in tamilnadu" / "msc nursing fees in government college".
       // Colleges from data/tn-msc-nursing-colleges-2023-24.ts (the university's latest posted M.Sc list).
       { q: "Which are the government M.Sc Nursing colleges in Tamil Nadu?", a: "The Tamil Nadu Dr. M.G.R. Medical University's latest M.Sc Nursing list on its website (academic year 2023-24) has three government colleges: College of Nursing, Madras Medical College, Chennai; College of Nursing, Madurai Medical College; and Government College of Nursing, Annamalai Nagar, Chidambaram (Cuddalore). Their seats, and the government-quota seats in self-financing colleges such as JKKN, are filled by the Selection Committee's online counselling, at fees As Per Government Norm." },
-      { q: "What is the M.Sc Nursing fee structure?", a: "Management Quota tuition per year: Medical Surgical Nursing ₹1,00,000; Obstetrics & Gynaecological Nursing ₹80,000; Psychiatric, Child Health and Community Health Nursing ₹75,000 each. Government-quota fees are As Per Government Norm. Hostel with mess is ₹60,000 or ₹75,000 a year, and the examination fee is as per the university notification." },
+      { q: "What is the M.Sc Nursing fee structure?", a: "Management Quota tuition per year: Medical Surgical Nursing ₹1,00,000; Obstetrics & Gynaecological Nursing ₹80,000; Psychiatric, Child Health and Community Health Nursing ₹75,000 each. Government-quota fees are As Per Government Norm. Hostel room is ₹27,500 to ₹72,500 a year; mess is separate, ₹42,500 or ₹62,500 a year. The examination fee is as per the university notification." },
       { q: "Can working nurses join M.Sc Nursing?", a: "Yes. Work experience is actually a prerequisite — minimum 1 year of clinical experience after RN registration is required. In-service quota seats are reserved for nurses working in Tamil Nadu government healthcare." },
       { q: "What is the career scope after M.Sc Nursing?", a: "M.Sc Nursing opens roles such as Nursing Tutor/Lecturer/Professor, Nurse Manager, Specialty Nurse (ICU/NICU/Oncology), Nurse Researcher, international clinical/teaching roles, and pathways to M.Phil and Ph.D in Nursing." },
       { q: "How long is the M.Sc Nursing course?", a: "M.Sc Nursing is a 2-year full-time program (4 semesters) including clinical postings, learning studio teaching, and a research dissertation in the chosen specialization." },
@@ -332,10 +334,11 @@ export const coursesAdmission: Record<CourseKey, CourseAdmission> = {
       { label: "Tuition Fee (Management Quota)", value: "₹65,000 / year" },
       { label: "Government Quota Fee", value: "As Per Government Norm" },
       // 2026-12-01: hostel / examination / one-time rows now copy the college's own /fee-structure page
-      // (hostel 60,000 or 75,000 with mess; examination fee as per university notification; admission
+      // (hostel and mess: MyJKKN Fee Config, 2026-12-03; examination fee as per university notification; admission
       // processing 5,000; caution deposit 5,000; library & lab in tuition). The old ranges (hostel 65-85k,
       // exam 15-20k, thesis 10k, kits 6k, uniform 5k) appeared in no fee document.
-      { label: "Hostel incl. mess (optional)", value: "₹60,000 / year (3-4 sharing) · ₹75,000 / year (double)" },
+      { label: "Hostel Room (optional)", value: "₹27,500 – ₹72,500 / year, by room type" },
+      { label: "Mess (optional)", value: "₹42,500 or ₹62,500 / year" },
       { label: "Examination Fee", value: "As per university notification" },
       { label: "Admission Processing Fee (one-time)", value: "₹5,000" },
       { label: "Caution Deposit (refundable)", value: "₹5,000" },
@@ -423,7 +426,7 @@ export const coursesAdmission: Record<CourseKey, CourseAdmission> = {
       { q: "Who is eligible for Post Basic B.Sc Nursing?", a: "GNM diploma holders from INC-recognized institutions with valid RN and RM registration with the State Nursing Council are eligible. Experience is not a minimum requirement for non-service candidates in the Tamil Nadu prospectus 2026-27; each completed year adds one merit mark, up to 10. Candidates also need a pass in the Higher Secondary course (10+2) or an equivalent examination." },
       { q: "Is there an entrance exam for Post Basic B.Sc Nursing?", a: "No. In Tamil Nadu, government-quota seats are filled from a merit list out of 100: 90 for Diploma in Nursing (GNM) marks and 10 for experience, one mark per completed year (Post Basic B.Sc (Nursing) prospectus 2026-27). Seats are allotted by online counselling. Management-quota seats at JKKN are filled through the college admission office." },
       { q: "When is the Post Basic BSc Nursing counselling date 2027?", a: "The 2027-28 Post Basic BSc Nursing counselling dates are not announced yet: the Tamil Nadu Selection Committee had published no 2027 schedule as of 2 November 2026. In 2026-27, the prospectus came out on 28 August 2026 and seats were allotted on 21 and 28 October 2026. JKKN's government-quota seats follow this counselling." },
-      { q: "What is the Post Basic B.Sc Nursing fee at JKKN?", a: "Management Quota tuition is ₹65,000 per year. Government Quota fees are As Per Government Norm. Hostel with mess is ₹60,000 or ₹75,000 a year, and the examination fee is as per the university notification." },
+      { q: "What is the Post Basic B.Sc Nursing fee at JKKN?", a: "Management Quota tuition is ₹65,000 per year. Government Quota fees are As Per Government Norm. Hostel room is ₹27,500 to ₹72,500 a year; mess is separate, ₹42,500 or ₹62,500 a year. The examination fee is as per the university notification." },
       { q: "How long does Post Basic B.Sc Nursing take?", a: "It is a 2-year full-time degree program (4 semesters). After completion, you receive a B.Sc Nursing degree from Tamil Nadu Dr. M.G.R. Medical University, equivalent to the regular B.Sc Nursing degree." },
       { q: "After Post Basic B.Sc Nursing, can I do M.Sc Nursing?", a: "Yes. After completing Post Basic B.Sc Nursing, you become eligible for M.Sc Nursing (with the standard 55% + 1 year experience requirement). All 5 M.Sc Nursing specializations are open to P.B.B.Sc graduates." },
       { q: "Can I work and study Post Basic B.Sc Nursing?", a: "Post Basic B.Sc Nursing at JKKN is a regular full-time program with mandatory clinical postings — it is not offered as a part-time/distance course. Working nurses typically take leave or NOC from their employer to attend." },

@@ -851,9 +851,9 @@ export default function MScNursing() {
                         <td className="px-6 py-4 text-center text-gray-700">₹75,000 – ₹1,00,000</td>
                       </tr>
                       <tr className="bg-white">
-                        <td className="px-6 py-4 font-medium text-gray-800">Hostel & Mess (Optional)</td>
-                        <td className="px-6 py-4 text-center text-gray-700">₹60,000</td>
-                        <td className="px-6 py-4 text-center text-gray-700">₹60,000</td>
+                        <td className="px-6 py-4 font-medium text-gray-800">Hostel (Optional): Classic Room + Classic Mess</td>
+                        <td className="px-6 py-4 text-center text-gray-700">₹70,000</td>
+                        <td className="px-6 py-4 text-center text-gray-700">₹70,000</td>
                       </tr>
                       <tr>
                         <td className="px-6 py-4 font-medium text-gray-800">Examination Fee</td>
@@ -862,8 +862,8 @@ export default function MScNursing() {
                       </tr>
                       <tr className="bg-[#006837]/5">
                         <td className="px-6 py-4 font-bold text-[#006837]">Total (Approx., tuition + optional hostel)</td>
-                        <td className="px-6 py-4 text-center font-bold text-[#006837]">₹1,35,000 – ₹1,60,000</td>
-                        <td className="px-6 py-4 text-center font-bold text-[#006837]">₹1,35,000 – ₹1,60,000</td>
+                        <td className="px-6 py-4 text-center font-bold text-[#006837]">₹1,45,000 – ₹1,70,000</td>
+                        <td className="px-6 py-4 text-center font-bold text-[#006837]">₹1,45,000 – ₹1,70,000</td>
                       </tr>
                     </tbody>
                   </table>
