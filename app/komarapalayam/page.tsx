@@ -36,7 +36,7 @@ const config: CityPageConfig = {
     "The campus is on NH-544 at Natarajapuram, within Komarapalayam town limits",
   reachBus:
     "All town buses and NH-544 route buses passing Komarapalayam stop near the campus; local autos available from Komarapalayam bus stand",
-  reachRail: "Erode Junction (5 km from campus)",
+  reachRail: "Erode Junction (21 km from campus)",
   faqSubtitle: "Nursing College in Komarapalayam — Your Questions Answered",
   faqs: [
     {
