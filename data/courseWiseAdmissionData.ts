@@ -69,7 +69,7 @@ export const coursesAdmission: Record<CourseKey, CourseAdmission> = {
       { label: "Admission Processing Fee (one-time)", value: "₹5,000" },
       { label: "Caution Deposit (refundable)", value: "₹5,000" },
       { label: "Library & Lab Fee", value: "Included in tuition fee" },
-      { label: "Uniform, Lab Coat, ID Kit", value: "Confirm with the admission office" },
+      { label: "Uniform, Hospital Training, Nursing Kit", value: "Included in tuition fee" },
     ],
     intake: "August – September 2026",
     ageLimit: "Minimum 17 years as on 31st December 2026 · Upper limit 35 years",

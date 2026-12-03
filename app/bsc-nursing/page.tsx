@@ -30,7 +30,7 @@ import {
 // does not show. Previously the schema carried its own 6 differently-worded questions, of
 // which only 1 appeared in the rendered DOM.
 const bscFaqs: { q: string; a: string }[] = [
-                { q: "What is the B.Sc Nursing fee at JKKN College?", a: "The annual fee is ₹1,50,000 for a female candidate and ₹1,75,000 for a male candidate, in each of the 4 years. Uniform and kit charges: please confirm with the admission office. Government Quota fees are As Per Government Norm. Hostel and mess fees are extra; please confirm with the admission office for the current amount. Merit-based fee concessions are available on 10+2 performance; contact the admissions office for the current concession table." },
+                { q: "What is the B.Sc Nursing fee at JKKN College?", a: "The annual fee is ₹1,50,000 for a female candidate and ₹1,75,000 for a male candidate, in each of the 4 years. This includes uniform, hospital training and the nursing kit. Government Quota fees are As Per Government Norm. Hostel and mess fees are extra; please confirm with the admission office for the current amount. Merit-based fee concessions are available on 10+2 performance; contact the admissions office for the current concession table." },
                 { q: "Is NEET required for B.Sc Nursing at JKKN?", a: "No, NEET is not required for B.Sc Nursing admission at JKKN College. Admission is completely merit-based on 10+2 marks with Physics, Chemistry, and Biology. Minimum 45% aggregate marks required (40% for SC/ST candidates). Apply online at jkkn.ai/apply/jkkn-admission-2026." },
                 { q: "What is the duration of B.Sc Nursing at JKKN?", a: "The B.Sc Nursing programme is a 4-year full-time undergraduate course. This includes 3.5 years of academic study combining theoretical classes and clinical rotations, followed by a 6-month mandatory internship." },
                 { q: "What are the career options after B.Sc Nursing from JKKN?", a: "Graduates can work as Staff Nurses, ICU Specialists, Community Health Nurses, Nursing Supervisors, or Nursing Educators (after M.Sc). Nurses can also work abroad after clearing that country's licence exam (such as NCLEX or OET/IELTS). NIRF 2026 records a median salary of ₹3,60,000 for the 2024-25 graduating cohort." },
@@ -339,7 +339,7 @@ export default function BScNursing() {
               <div className="bg-gradient-to-br from-[#006837] to-[#002309] rounded-xl p-6 text-white">
                 <div className="text-3xl font-bold text-[#7cb983] mb-2">₹1.5L</div>
                 <h3 className="text-lg font-bold mb-2">Annual Fee (Female)</h3>
-                <p className="text-gray-200 text-sm">₹1,75,000 a year for male learners. Uniform and kit charges: confirm with the admission office. See the full <Link href="/fee-structure" className="text-[#7cb983] hover:underline">fee structure</Link>.</p>
+                <p className="text-gray-200 text-sm">₹1,75,000 a year for male learners. Includes uniform, hospital training and the nursing kit. See the full <Link href="/fee-structure" className="text-[#7cb983] hover:underline">fee structure</Link>.</p>
               </div>
               <div className="bg-gradient-to-br from-[#006837] to-[#002309] rounded-xl p-6 text-white">
                 <div className="text-3xl font-bold text-[#7cb983] mb-2">Abroad</div>
