@@ -56,7 +56,7 @@ export default function OurInstitutions() {
               </p>
 
               <p className="text-justify">
-                Located in Komarapalayam, just 15 km from Erode City, Tamil Nadu, India, our institutions are easily accessible. The Erode railway station and Salem/Coimbatore airports are conveniently nearby, enhancing connectivity for learners from various locations.
+                Located in Komarapalayam, 18 km from Erode bus stand, Tamil Nadu, India, our institutions are easily accessible. The Erode railway station and Salem/Coimbatore airports are conveniently nearby, enhancing connectivity for learners from various locations.
               </p>
 
               <p className="text-justify">
