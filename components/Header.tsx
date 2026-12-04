@@ -20,13 +20,13 @@ export default function Header() {
   const [activeNestedSubmenu, setActiveNestedSubmenu] = useState<string | null>(null);
 
   // Split navigation menu for two-row layout at lg (1024px)
-  const firstRowNav = navigationMenu.slice(0, 5); // First 5 items
-  const secondRowNav = navigationMenu.slice(5); // Remaining items
+  const firstRowNav = navigationMenu.slice(0, 7); // First 7 items, so both rows fit beside the button at 1024px
+  const secondRowNav = navigationMenu.slice(7); // Remaining items
 
   return (
     <header className="bg-white shadow-sm fixed top-0 left-0 right-0 z-50">
       {/* Main Navigation */}
-      <nav className="w-full py-3 px-4 lg:px-8">
+      <nav className="w-full py-3 px-4 xl:px-8">
         <div className="max-w-[1600px] mx-auto">
 
           {/* ── Mobile layout (below lg) ── */}
@@ -70,7 +70,7 @@ export default function Header() {
             <div className="flex flex-col flex-1">
 
               {/* Row 1 */}
-              <div className="flex items-center justify-center gap-0.5">
+              <div className="flex items-center justify-center gap-0 xl:gap-0.5">
                 {firstRowNav.map((item) => (
                   <div
                     key={item.label}
@@ -82,12 +82,12 @@ export default function Header() {
                     }}
                   >
                     {item.submenu ? (
-                      <button className="text-black hover:text-primary font-semibold text-[13px] px-2 py-2 transition-colors whitespace-nowrap flex items-center gap-1">
+                      <button className="text-black hover:text-primary font-semibold text-[13px] px-1.5 xl:px-2 py-2 transition-colors whitespace-nowrap flex items-center gap-1">
                         {item.label}
                         <svg className="w-3 h-3 fill-current" viewBox="0 0 12 12"><path d="M6 9L1 4h10z" /></svg>
                       </button>
                     ) : (
-                      <Link href={item.href} className="text-black hover:text-primary font-semibold text-[13px] px-2 py-2 transition-colors whitespace-nowrap flex items-center gap-1">
+                      <Link href={item.href} className="text-black hover:text-primary font-semibold text-[13px] px-1.5 xl:px-2 py-2 transition-colors whitespace-nowrap flex items-center gap-1">
                         {item.label}
                       </Link>
                     )}
@@ -95,7 +95,7 @@ export default function Header() {
                     {/* First Level Submenu */}
                     {/* Always in the server HTML so crawlers can follow the links; hover only toggles visibility. */}
                     {item.submenu && (
-                      <div style={activeSubmenu === item.label ? undefined : { display: "none" }} className={`absolute top-full mt-0 bg-white shadow-lg py-2 ${item.label === 'OTHERS' ? 'min-w-[500px] grid grid-cols-2 gap-x-2 divide-x divide-gray-200' : 'min-w-[240px]'} border border-gray-200 z-50 ${['OTHERS', 'COMMITTEE', 'RESEARCH'].includes(item.label) ? 'right-0' : 'left-0'}`}>
+                      <div style={activeSubmenu === item.label ? undefined : { display: "none" }} className={`absolute top-full mt-0 bg-white shadow-lg py-2 ${item.label === 'OTHERS' ? 'min-w-[500px] grid grid-cols-2 gap-x-2 divide-x divide-gray-200' : 'min-w-[240px]'} border border-gray-200 z-50 ${['COMMITTEE', 'RESEARCH'].includes(item.label) ? 'right-0' : 'left-0'}`}>
                         {item.submenu.map((subitem: SubmenuItem) => (
                           <div
                             key={subitem.label}
@@ -135,7 +135,7 @@ export default function Header() {
               </div>
 
               {/* Row 2 */}
-              <div className="flex items-center justify-center gap-0.5">
+              <div className="flex items-center justify-center gap-0 xl:gap-0.5">
                 {secondRowNav.map((item) => (
                   <div
                     key={item.label}
@@ -147,12 +147,12 @@ export default function Header() {
                     }}
                   >
                     {item.submenu ? (
-                      <button className="text-black hover:text-primary font-semibold text-[13px] px-2 py-2 transition-colors whitespace-nowrap flex items-center gap-1">
+                      <button className="text-black hover:text-primary font-semibold text-[13px] px-1.5 xl:px-2 py-2 transition-colors whitespace-nowrap flex items-center gap-1">
                         {item.label}
                         <svg className="w-3 h-3 fill-current" viewBox="0 0 12 12"><path d="M6 9L1 4h10z" /></svg>
                       </button>
                     ) : (
-                      <Link href={item.href} className="text-black hover:text-primary font-semibold text-[13px] px-2 py-2 transition-colors whitespace-nowrap flex items-center gap-1">
+                      <Link href={item.href} className="text-black hover:text-primary font-semibold text-[13px] px-1.5 xl:px-2 py-2 transition-colors whitespace-nowrap flex items-center gap-1">
                         {item.label}
                       </Link>
                     )}
@@ -160,7 +160,7 @@ export default function Header() {
                     {/* First Level Submenu */}
                     {/* Always in the server HTML so crawlers can follow the links; hover only toggles visibility. */}
                     {item.submenu && (
-                      <div style={activeSubmenu === item.label ? undefined : { display: "none" }} className={`absolute top-full mt-0 bg-white shadow-lg py-2 ${item.label === 'OTHERS' ? 'min-w-[500px] grid grid-cols-2 gap-x-2 divide-x divide-gray-200' : 'min-w-[240px]'} border border-gray-200 z-50 ${['OTHERS', 'COMMITTEE', 'RESEARCH'].includes(item.label) ? 'right-0' : 'left-0'}`}>
+                      <div style={activeSubmenu === item.label ? undefined : { display: "none" }} className={`absolute top-full mt-0 bg-white shadow-lg py-2 ${item.label === 'OTHERS' ? 'min-w-[500px] grid grid-cols-2 gap-x-2 divide-x divide-gray-200' : 'min-w-[240px]'} border border-gray-200 z-50 ${['COMMITTEE', 'RESEARCH'].includes(item.label) ? 'right-0' : 'left-0'}`}>
                         {item.submenu.map((subitem: SubmenuItem) => (
                           <div
                             key={subitem.label}
